@@ -1,0 +1,6 @@
+[
+  { "id": 1, "idEquipe": 1, "nom": "Mbappé", "numero": 7, "poste": "Attaquant" },
+  { "id": 2, "idEquipe": 1, "nom": "Verratti", "numero": 6, "poste": "Milieu" },
+  { "id": 3, "idEquipe": 2, "nom": "Messi", "numero": 10, "poste": "Attaquant" },
+  { "id": 4, "idEquipe": 3, "nom": "Benzema", "numero": 9, "poste": "Attaquant" }
+]
